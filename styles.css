@@ -1,0 +1,129 @@
+/* Color Palette: Black, Light Grey, Matrix Green */
+:root {
+  --black: #000000;
+  --grey: #d1d5db;
+  --green: #00ff41;
+  --green-soft: rgba(0, 255, 65, 0.15);
+}
+
+html, body {
+  background: #000000;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  background: var(--black);
+  color: var(--grey);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.table-wrapper {
+  max-width: 95vw;
+  margin: 0 auto;
+  overflow-x: auto;        /* Enables sideways scrolling */
+  overflow-y: hidden;
+  white-space: nowrap;     /* Prevents table from overflowing vertically */
+  padding-bottom: 10px;
+  scrollbar-width: thin;   /* Slim scrollbar */
+}
+
+h1 {
+  color: var(--grey);
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+}
+
+.controls button {
+  background: var(--green-soft);
+  color: var(--grey);
+  border: 1px solid var(--green);
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s ease;
+}
+
+.controls button:hover {
+  background: var(--green);
+  color: var(--black);
+}
+
+.table-wrapper {
+  border: 1px solid var(--green);
+  border-radius: 3px;
+  padding: 0px;
+  background: rgba(0, 255, 65, 0.05);
+}
+
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+thead th {
+  background: rgba(0, 255, 65, 0.2);
+  color: var(--grey);
+  padding: 10px;
+  text-align: left;
+  font-size: 0.9rem;
+  border-bottom: 2px solid var(--green);
+}
+
+tbody td {
+  padding: 10px;
+  border-bottom: 1px solid rgba(0, 255, 65, 0.18);
+  border-right: 1px solid rgba(0, 255, 65, 0.18);
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+tbody td:last-child {
+  border-right: none;
+}
+
+input, select {
+  width: 115px;
+  padding: 6px;
+  border-radius: 4px;
+  background: #0a0a0a;
+  border: 1px solid var(--green);
+  color: var(--grey);
+}
+
+input[type="file"] {
+  color: var(--grey);
+}
+
+input[type="checkbox"] {
+  transform: scale(1.2);
+}
+
+@media (max-width: 900px) {
+  input, select {
+    width: 90px;
+  }
+  h1 { font-size: 1.5rem; }
+}
