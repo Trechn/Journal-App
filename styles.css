@@ -6,6 +6,77 @@
   --green-soft: rgba(0, 255, 65, 0.15);
 }
 
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.tab {
+  background: transparent;
+  border: 1px solid #00ff41;
+  color: #b3b3b3;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+.tab.active {
+  background: #00ff41;
+  color: #000;
+}
+
+/* Tab visibility */
+.tab-content {
+  display: none;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+/* Psychology Journal */
+.psychology-journal {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.entry {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.entry label {
+  font-size: 0.9rem;
+  color: #b3b3b3;
+}
+
+.entry input,
+.entry textarea {
+  background: #000;
+  border: 1px solid #00ff41;
+  color: #b3b3b3;
+  padding: 10px;
+  resize: vertical;
+}
+
+.entry textarea {
+  min-height: 100px;
+}
+
+.save-entry {
+  align-self: flex-start;
+  background: #00ff41;
+  color: #000;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
 html, body {
   background: #000000;
   margin: 0;

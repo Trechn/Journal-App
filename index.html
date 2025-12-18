@@ -16,6 +16,12 @@
       <button id="exportCsv">Export CSV</button>
     </div>
 
+    <div class="tabs">
+      <button class="tab active" data-tab="trading">Trading Journal</button>
+      <button class="tab" data-tab="psychology">Psychology Journal</button>
+    </div>
+
+    <div class="tab-content active" id="trading">
     <div class="table-wrapper">
       <table id="journalTable">
         <thead>
@@ -41,7 +47,71 @@
         </thead>
         <tbody></tbody>
       </table>
+      </div>
     </div>
+      
+    <div class="tab-content" id="psychology">
+    <div class="psychology-journal">
+
+    <div class="entry">
+      <label>Trade Number</label>
+      <input type="number">
+    </div>
+
+    <div class="entry">
+      <label>Date</label>
+      <input type="date">
+    </div>
+
+    <div class="entry">
+      <label>Order Type</label>
+      <input type="text">
+    </div>
+
+    <div class="entry">
+      <label>CA</label>
+      <input type="text">
+    </div>
+
+    <div class="entry">
+      <label>Thesis</label>
+      <textarea></textarea>
+    </div>
+
+    <div class="entry">
+      <label>Emotional State</label>
+      <textarea></textarea>
+    </div>
+
+    <div class="entry">
+      <label>Outcome</label>
+      <textarea></textarea>
+    </div>
+
+    <div class="entry">
+      <label>Exit Reason</label>
+      <textarea></textarea>
+    </div>
+
+    <div class="entry">
+      <label>Afterthought</label>
+      <textarea></textarea>
+    </div>
+
+    <div class="entry">
+      <label>Lesson Learned</label>
+      <textarea></textarea>
+    </div>
+
+    <div class="entry">
+      <label>Screenshot</label>
+      <input type="file" accept="image/*">
+    </div>
+
+    <button class="save-entry">Save Entry</button>
+
+  </div>
+</div>
 
   </main>
   <script src="app.js"></script>
